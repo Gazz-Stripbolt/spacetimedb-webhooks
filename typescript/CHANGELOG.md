@@ -4,6 +4,11 @@ All notable changes to `@pogly/spacetimedb-webhooks` are listed here. It follows
 
 ## Unreleased
 
+## 0.1.5 (2026-12-10)
+
+- Works with SpacetimeDB 2.15, 2.16 and 2.17: the `spacetimedb` peer range is now `>=2.13.0 <2.18.0`. No code changes.
+- Demos, CI and docs moved to SpacetimeDB 2.17. The C# demo's `.csproj` uses the .NET 10 layout from 2.15 (WASM settings only when building for `wasi-wasm`).
+
 ## 0.1.4 (2026-10-31)
 
 - A crash can no longer strand a delivery. A flush job is deleted before the flush runs, so a crash with a delivery in flight used to leave the message waiting for the next event. A backstop job is now committed with the lease, and the message is redelivered when the lease ends.

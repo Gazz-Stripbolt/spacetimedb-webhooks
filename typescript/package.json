@@ -1,6 +1,6 @@
 {
   "name": "@pogly/spacetimedb-webhooks",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Verified inbound and signed outbound webhooks for SpacetimeDB, as a submodule: GitHub, Twitch EventSub, Stripe, Discord, Standard Webhooks, generic HMAC; transactional outbox with retries. Same behaviour as webhooks.rs / Webhooks.cs.",
   "license": "MIT",
   "type": "module",
@@ -50,10 +50,10 @@
     "@noble/hashes": "^1.8.0"
   },
   "peerDependencies": {
-    "spacetimedb": "2.13.* || 2.14.*"
+    "spacetimedb": ">=2.13.0 <2.18.0"
   },
   "devDependencies": {
-    "spacetimedb": "2.14.*",
+    "spacetimedb": "2.17.*",
     "typescript": "^5.9.0"
   },
   "publishConfig": {
