@@ -4,6 +4,11 @@ All notable changes to `@pogly/spacetimedb-webhooks` are listed here. It follows
 
 ## Unreleased
 
+## 0.1.6 (2026-12-10)
+
+- Works with SpacetimeDB 2.18: the `spacetimedb` peer range is now `>=2.13.0 <2.19.0`. No code changes.
+- Demos, CI and docs moved to SpacetimeDB 2.18.
+
 ## 0.1.5 (2026-12-10)
 
 - Works with SpacetimeDB 2.15, 2.16 and 2.17: the `spacetimedb` peer range is now `>=2.13.0 <2.18.0`. No code changes.
